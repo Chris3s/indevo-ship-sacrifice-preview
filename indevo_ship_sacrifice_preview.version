@@ -1,16 +1,11 @@
 {
-	"id": "indevo_ship_sacrifice_preview",
-	"name": "IndEvo Ship Sacrifice Preview",
-	"author": "Chrises",
-	"version": "0.1.0",
-	"description": "Shows which hulls an IndEvo automated starship factory can build and their DP requirements. Also shows DP tier thresholds and parts conversion rate for the Gacha Station.",
-	"gameVersion": "0.98.5a-RC9",
-	"dependencies": [
-		{
-			"id": "IndEvo",
-			"name": "Industrial.Evolution"
-		}
-	],
-	"jars": ["jars/C-IndEvoShipSacrificePreview.jar"],
-	"modPlugin": "indevo.exploration.salvage.specials.RoulettePreviewModPlugin"
+    "masterVersionFile": "https://raw.githubusercontent.com/Chris3s/indevo-ship-sacrifice-preview/main/indevo_ship_sacrifice_preview.version",
+    "modName": "IndEvo Ship Sacrifice Preview",
+    "modThreadId": 0,
+    "modVersion": {
+        "major": 0,
+        "minor": 1,
+        "patch": 0
+    },
+    "directDownloadURL": "https://github.com/Chris3s/indevo-ship-sacrifice-preview/releases/download/v0.1.0/IndEvo-Ship-Sacrifice-Preview-0.1.0.zip"
 }
