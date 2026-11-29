@@ -3,7 +3,7 @@
 	"name": "IndEvo Ship Sacrifice Preview",
 	"author": "Chrises",
 	"version": "0.1.0",
-	"description": "Shows which hulls an IndEvo automated starship factory can build and their DP requirements. Also shows DP tier thresholds and parts conversion rate for the Gacha Station.",
+	"description": "Shows which hulls an IndEvo automated starship factory can build and their DP requirements. Also shows DP tier thresholds and parts conversion rate for it.",
 	"gameVersion": "0.98.5a-RC9",
 	"dependencies": [
 		{
